@@ -29,6 +29,20 @@ Tidak boleh ditutup agar dapat menjalankan aplikasinya
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 <img width="914" alt="html" src="https://user-images.githubusercontent.com/62317618/77827832-7dc80300-714a-11ea-925b-1548bef6cd40.PNG">
 
+Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya :
+
+    git init
+    git add .
+    git commit -m "tekweb1800016036"
+    git config --global user.email "ricky1800016085@webmail.uad.ac.id"
+    git config --global user.name "ricbahtiars" (untuk melakukan configurasi terhadap akun github)
+    git remote add https://github.com/ricbahtiars/tekwebuad1800016085.git
+    git push -u origin master
+    <img width="488" alt="u1 (2)" src="https://user-images.githubusercontent.com/62317618/77828018-c633f080-714b-11ea-9bc2-ca96276ebec7.PNG">
+<img width="467" alt="u2 (2)" src="https://user-images.githubusercontent.com/62317618/77828020-c7fdb400-714b-11ea-8b80-e426fefd1b27.PNG">
+<img width="560" alt="u3 (2)" src="https://user-images.githubusercontent.com/62317618/77828021-c92ee100-714b-11ea-897f-89068c522df3.PNG">
+<img width="453" alt="ureset" src="https://user-images.githubusercontent.com/62317618/77828024-ca600e00-714b-11ea-80ae-6eae681ffb04.PNG">
+
 
 
 
