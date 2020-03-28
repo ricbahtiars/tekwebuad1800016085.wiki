@@ -15,3 +15,11 @@ Membuat Proyek baru pada lokal komputer.
 1. Ketikkan perintah ng new tekweb1800016085.
 <img width="424" alt="i3" src="https://user-images.githubusercontent.com/62317618/77827440-40fb0c80-7148-11ea-802b-d924b37a329c.PNG">
 
+Masukkan routing YES
+Fungsinya Untuk navigasi
+
+2. Kemudian kita masuk kedalam folder tadi dengan cara : Cd tekweb1800016036.
+3. Kemudian masuk ke server dengan cara : Ng serve.
+
+
+
