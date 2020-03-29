@@ -18,7 +18,7 @@ Membuat Proyek baru pada lokal komputer.
 Masukkan routing YES
 Fungsinya Untuk navigasi
 
-2. Kemudian kita masuk kedalam folder tadi dengan cara : Cd tekweb1800016036.
+2. Kemudian kita masuk kedalam folder tadi dengan cara : Cd tekweb1800016085.
 3. Kemudian masuk ke server dengan cara : Ng serve.
 4. Proses developing servernya.
 Tidak boleh ditutup agar dapat menjalankan aplikasinya
