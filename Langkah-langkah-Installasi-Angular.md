@@ -28,6 +28,8 @@ Tidak boleh ditutup agar dapat menjalankan aplikasinya
 
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 <img width="914" alt="html" src="https://user-images.githubusercontent.com/62317618/77827832-7dc80300-714a-11ea-925b-1548bef6cd40.PNG">
+<img width="914" alt="host" src="https://user-images.githubusercontent.com/62317618/77856453-86d7d380-7221-11ea-88bb-1f556c0f71cf.PNG">
+
 
 Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya :
 
