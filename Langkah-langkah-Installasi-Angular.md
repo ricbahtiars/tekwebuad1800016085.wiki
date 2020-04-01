@@ -35,7 +35,7 @@ Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat seb
 
     git init
     git add .
-    git commit -m "tekweb1800016036"
+    git commit -m "tekweb1800016085"
     git config --global user.email "ricky1800016085@webmail.uad.ac.id"
     git config --global user.name "ricbahtiars" (untuk melakukan configurasi terhadap akun github)
     git remote add https://github.com/ricbahtiars/tekwebuad1800016085.git
