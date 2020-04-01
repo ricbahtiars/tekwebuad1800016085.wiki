@@ -1,4 +1,5 @@
 Langkah-Langkah untuk membuat navigasi pada angular di windows:
+
 1.Masukkana perintah 
 ng g component pages/praktikum 1
 ng g component pages/praktikum 2
