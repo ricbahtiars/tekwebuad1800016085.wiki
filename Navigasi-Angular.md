@@ -7,6 +7,7 @@ untuk membuat isi baru pada folder pages yang terdapat pada folder app.
 <img width="489" alt="ng g compoonent" src="https://user-images.githubusercontent.com/62317618/78114095-efde6780-742a-11ea-99ec-1bdfb65603b1.PNG">
 
 2.Jika sudah berhasil, kemudian cek isi dari folder pages.
+
 <img width="190" alt="isi pages" src="https://user-images.githubusercontent.com/62317618/78114695-dee22600-742b-11ea-9e58-2224c799524d.PNG">
 
 Jika berhasil, terdapat praktikum3.component.html, praktikum3.component.scss, praktikum3.component.spec.ts, praktikum3.component.ts.
